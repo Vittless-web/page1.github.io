@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=2.0, minimum-scale=1.0">
+        <title>Vittles.com</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="fonts.css">
+        <link rel="stylesheet" href="class.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    </head>
+
+    <body>
+        <div class="box-p">
+
+            <div class="box-img-h1">
+                <img class="img1" src="img/miau2.png" alt="Bitia quian" width="270em"></img>
+                <h1>Bitia Quian</h1>
+            </div>
+
+            <div class="box-links">
+
+                <div class="link-whatsapp">
+                    <h3 class="h3w">Whatsapp</h3>
+                    <img class="icon1" src="img/whatsapp.svg" alt="whatsapp icon" width="35rem">
+                    <a href="https://wa.me/595987297111" style="display: none;">Este enlace no se verá</a>
+                </div>
+
+                <div class="link-totvs">
+                    <h3 class="h3t">TOTVS</h3>
+                    <img class="icon2" src="img/TOTVS.jpg" alt="totvs icon" width="35rem">
+                    <a href="https://www.instagram.com/totvsparaguay?igsh=MWRlNjB2ZGJsejg4MA==" style="display: none;">Este enlace no se verá</a>
+                </div>
+
+                <div class="link-linkedin">
+                    <h3 class="h3l">LinkedIn</h3>
+                    <img class="icon3" src="img/linkedin.png" alt="linkedin icon" width="35rem">
+                    <a href="https://www.linkedin.com/in/bitia-quian-56a435349/" style="display: none;">Este enlace no se verá</a>
+                </div>
+
+            </div>
+            
+        </div>
+
+    <script>
+        $(".link-totvs").click(function() {
+  window.location = $(this).find("a").attr("href"); 
+  return false;
+});
+    </script>
+
+    <script>
+        $(".link-whatsapp").click(function() {
+  window.location = $(this).find("a").attr("href"); 
+  return false;
+});
+    </script>
+
+    <script>
+        $(".link-linkedin").click(function() {
+  window.location = $(this).find("a").attr("href"); 
+  return false;
+});
+    </script>
+
+    </body>
+</html>

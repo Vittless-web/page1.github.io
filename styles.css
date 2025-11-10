@@ -1,0 +1,38 @@
+body {
+    background-image: url('img/ejecutiva.jpg');
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    position: relative;
+
+    
+
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    /* Este estilo solo se aplica a iPads y tablets similares */
+    body {
+        transform: scale(1.7);
+        margin-top: 20rem;
+    }
+}
+
+@media screen and (min-width: 100px) and (max-width: 330px) {
+    /* Este estilo solo se aplica a iPads y tablets similares */
+    body {
+        transform: scale(0.3);
+        margin-left: 45%;
+        height: 40%;
+        width: 20%;
+        
+    }
+
+    html {
+        height: 40%;
+        width: 40%;
+    }
+}
+
+
+
+
